@@ -38,8 +38,6 @@ The workbook supplied with this project contains one sheet, `Online Retail`, wit
 - **Microsoft Excel** – source workbook and data inspection.
 - **Microsoft Power BI Desktop** – dashboard and visual analysis.
 
-Only list additional tools, Power Query steps, or DAX measures if you actually used them.
-
 ## Dashboard contents
 
 The supplied PBIX report contains one report page with these visuals:
@@ -61,8 +59,6 @@ These figures are calculated directly from the supplied workbook using `Sales = 
 - Highest country by all-record line-value sum: **United Kingdom, 8,187,806.36**.
 - Next highest countries by all-record line-value sum: Netherlands (**284,661.54**), EIRE (**263,276.82**), Germany (**221,698.21**), and France (**197,403.90**).
 
-Currency symbol is not specified in the workbook itself; confirm the intended currency before adding one.
-
 ## Data quality checks
 
 The supplied workbook contains:
@@ -72,8 +68,6 @@ The supplied workbook contains:
 - 10,624 rows with negative `Quantity`.
 - 2 rows with negative `UnitPrice`.
 - 2,515 rows with zero `UnitPrice`.
-
-These are observations, not proof that all such rows should be deleted. Returns/cancellations and missing customer identifiers may be meaningful. Document any exclusion or correction rule before applying it.
 
 ## Repository structure
 
@@ -93,8 +87,6 @@ online-retail-sales-analysis/
 └── README.md
 ```
 
-The two project files are not embedded in this documentation ZIP. Add your supplied workbook and PBIX to the repository root, or use Git LFS / an external download link if repository file-size limits become an issue. Check dataset redistribution terms before publishing the raw data.
-
 ## How to use
 
 1. Download or clone the repository.
@@ -105,7 +97,7 @@ The two project files are not embedded in this documentation ZIP. Add your suppl
 
 ## Author
 
-**[Your Name]**  
+**[Ashlesha Shinde]**  
 Aspiring Data Analyst | Excel | Power BI | Data Analysis
 
-[LinkedIn](YOUR_LINKEDIN_URL) · [GitHub](YOUR_GITHUB_PROFILE_URL)
+[LinkedIn](https://www.linkedin.com/in/ashlesha-shinde-19064532a/)
